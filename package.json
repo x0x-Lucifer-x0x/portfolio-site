@@ -1,0 +1,14 @@
+{
+  "name": "meetvachhani-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Meet Vachhani Portfolio Site",
+  "scripts": {
+    "dev": "npx serve .",
+    "build": "echo 'Static site - no build needed'",
+    "lint": "echo 'No linting configured'"
+  },
+  "dependencies": {
+    "@vercel/analytics": "^1.1.1"
+  }
+}
